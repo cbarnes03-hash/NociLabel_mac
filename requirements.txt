@@ -1,0 +1,6 @@
+# Runtime dependencies (installed into the private .venv by the installer)
+PySide6>=6.6,<7
+pandas>=2.1,<4
+numpy>=1.26,<3
+scipy>=1.11,<2
+vitaldb>=1.7,<2
